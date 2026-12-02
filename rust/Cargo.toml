@@ -1,0 +1,22 @@
+[package]
+name = "cipherkeep"
+version = "1.0.0"
+edition = "2021"
+
+[[bin]]
+name = "cipherkeep"
+path = "src/main.rs"
+
+[dependencies]
+# pinned to the algorithms the shared format specifies
+aes-gcm = "0.10"
+pbkdf2 = { version = "0.12", features = ["simple"] }
+sha2 = "0.10"
+base64 = "0.22"
+serde_json = "1"
+getrandom = "0.2"
+
+[profile.release]
+opt-level = 2
+lto = true
+panic = "abort"

@@ -1,0 +1,5 @@
+# Generated from the project's actual imports.
+# Versions are intentionally unpinned: pin them once the
+# project has been tested against specific releases.
+cryptography
+openpyxl
